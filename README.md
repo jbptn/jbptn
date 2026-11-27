@@ -1,0 +1,38 @@
+## Hi, I'm Jean-Baptiste 👋
+
+**Supply Chain Planner & Data Scientist** at STMicroelectronics (Grenoble, France).
+I work where supply chain meets data: planning analytics, automated reporting and decision support for semiconductor manufacturing, and I'm building my way toward **demand forecasting**.
+
+---
+
+### What I work on
+
+- 📊 **Planning analytics** — WIP, backlog and shipment monitoring, Power BI dashboards, automated data flows
+- 📈 **Demand forecasting (learning path)** — statistical baselines (ARIMA, ETS) toward ML forecasting, through hands-on portfolio projects
+- 🕸️ **Graph data for decision-making** — Neo4j, knowledge graphs and GraphRAG applied to supply chain decisions (MS thesis topic)
+
+### Current projects
+
+| Project | What it is | Status |
+|---|---|---|
+| **BikeHub** | Bike-part comparison platform built on a compatibility graph: riders get parts that actually fit their bike, through a virtual garage that tracks their components | Private · in progress |
+| **Supply Chain Data Science Portfolio** | 10 end-to-end projects: EDA, ARIMA baselines, ABC/XYZ segmentation, ML forecasting, safety stock, anomaly detection, Monte Carlo | Coming soon |
+| **MS thesis** | GraphRAG + ML for supply chain decision support | 2026–2027 |
+
+### Toolbox
+
+**Data & ML:** Python · pandas · statsmodels · scikit-learn · XGBoost · SQL  
+**Graph & AI:** Neo4j · LLMs (local & cloud) · NLP pipelines  
+**Business intelligence:** Power BI · DAX · Power Query · Power Automate · Excel  
+**Supply chain:** demand planning · S&OP · inventory optimization · Lean Six Sigma
+
+### Education & certifications
+
+- 🎓 **MS Data Science** — Ensimag (Grenoble INP) × Grenoble École de Management *(in progress)*
+- 🎓 **MSc Supply Chain Management** — Rennes School of Business
+- ✅ **Lean Six Sigma Green Belt**
+- 📚 **ASCM CPIM** — Certified in Planning and Inventory Management *(in preparation)*
+
+---
+
+📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/jean-baptiste-pothin-991836189/)
