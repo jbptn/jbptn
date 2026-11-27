@@ -33,6 +33,12 @@ I work where supply chain meets data: planning analytics, automated reporting an
 - ✅ **Lean Six Sigma Green Belt**
 - 📚 **ASCM CPIM** — Certified in Planning and Inventory Management *(in preparation)*
 
+**Selected certifications**
+
+- [Mathematics for Machine Learning and Data Science](https://coursera.org/verify/specialization/VSIV3NGK4D1F) — DeepLearning.AI · 3-course specialization (linear algebra, calculus, probability & statistics)
+- [Neo4j: Cypher, GDS, GraphQL, LLM, Knowledge Graphs for RAG](https://coursera.org/verify/O0SF9WR2UO4Y) — Packt
+- [Harnessing the Power of Data with Power BI](https://coursera.org/verify/LI2ZVXLQHIHI) — Microsoft
+
 ---
 
 📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/jean-baptiste-pothin-991836189/)
