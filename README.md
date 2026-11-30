@@ -1,7 +1,7 @@
 ## Hi, I'm Jean-Baptiste 👋
 
 **Supply Chain Planner & Data Scientist** at STMicroelectronics (Grenoble, France).
-I work where supply chain meets data: planning analytics, automated reporting and decision support for semiconductor manufacturing, and I'm building my way toward **demand forecasting**.
+I work where supply chain meets data: planning analytics, automated reporting and decision support for semiconductor manufacturing, and I'm building my way toward **demand and capacity forecasting**.
 
 ---
 
