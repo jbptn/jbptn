@@ -21,7 +21,7 @@ I work where supply chain meets data: planning analytics, automated reporting an
 
 ### 🎓 Master's thesis — Machine learning on time-series data
 
-*Graduating project · Rennes School of Business · 2026 · confidential*
+*Graduating project · Rennes School of Business · 2026 *
 
 - **Framing:** turned a duration-prediction question into a supervised regression problem on time-stamped data, run end to end with the CRISP-DM methodology.
 - **Data preparation:** built the dataset from daily snapshots, cleaned it and engineered temporal features (elapsed time, progress and velocity indicators, rolling workload measures, calendar effects), with systematic checks against data leakage.
